@@ -1,0 +1,2 @@
+name=CYD Calculator
+version=1.3
